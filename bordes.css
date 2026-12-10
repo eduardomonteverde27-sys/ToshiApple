@@ -1,0 +1,232 @@
+*{box-sizing: border-box;}
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image:url("imagenes/snow.gif"), url("imagenes/bg.png"), linear-gradient(to bottom,black, white);
+    background-blend-mode:screen, multiply, normal;
+
+    background-attachment: fixed;
+    background-size: 50%,cover,cover;
+    background-position: center;
+    background-repeat: repeat,no-repeat,no-repeat;
+}
+
+.encabezado{
+    position: static;
+    background-image:url("imagenes/es.gif"),
+    linear-gradient(180deg, #000000, #C892D3);
+    
+    background-size:  45%,cover;
+    background-position: center;
+    background-blend-mode: overlay,normal;
+
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 3px solid #FFFFFF;
+}
+
+.encabezado h1{
+    margin: 0 0 10px 0;
+}
+.encabezado p{
+    margin: 0;
+}
+.biografia{
+    display: flex;
+    align-items: center;   /* centra el texto verticalmente respecto a la imagen */
+    text-align: left;
+    gap: 35px;  
+    color: white;
+    line-height: 2;
+}
+.biografia img {
+    width: 25%;
+}
+
+.menu{
+    padding: 15px;
+
+}
+.menu a{
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    margin: 100 15px;
+    padding: 8px 15px;
+    border: 1px solid transparent;
+
+
+}
+.menu a:hover{
+    border: 2px solid white;
+  border-radius: 10px;
+}
+
+.titulo-productos {
+text-align: center;
+margin-top: 15px;
+margin-bottom: 25px;
+padding: 10px;
+color: white;
+border-bottom: 3px
+}
+
+.productos
+{
+width: 90%;
+max-width: 1100px;
+margin: 0 auto;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 25px; padding: 20px;
+}
+.ejemplos
+{
+width: 90%;
+max-width: 2100px;
+margin: 0 auto;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 25px; padding: 20px;
+}
+
+.logo {
+position: relative;
+width: 70%;
+
+text-align: center;
+}
+
+.CEO {
+position: relative;
+width: 7.5%;
+mix-blend-mode: screen;
+text-align: center;
+}
+
+.producto {
+position: relative;
+top: 20px;
+background-image: linear-gradient(to bottom,#FFFFFF, #EDEDED);
+width: 40%;
+padding: 5px;
+margin: 10px;
+border: 2px
+solid #cccccc;
+border-radius: 10px;
+text-align: center;
+box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+.ejemplo {
+position: relative;
+top: 20px;
+text-align: center;
+}
+
+.oferta {
+position: absolute;
+top: 10px; right: 10px;
+background-color: #e53935;
+color: white; padding:
+6px 10px; border: 2px solid white;
+border-radius: 5px;
+font-size: 12px; font-weight:bold;
+}
+.F-oferta {
+position: absolute;
+top: 10px; right: 10px;
+background-color: #3C3C3C;
+color: white; padding:
+6px 10px; border: 2px solid white;
+border-radius: 5px;
+font-size: 12px; font-weight:bold;
+}
+.producto h3 {
+margin: 15px 0 10px 0;
+}
+.producto p{
+padding: 5px; line-height: 1.5;
+}
+.imagen-producto {
+font-size: 80px;
+padding: 10px;
+margin-bottom: 10px;
+border-bottom: 1px solid #ddd;
+}
+
+.precio {
+color: #000000;
+font-size: 22px;
+font-weight: bold;
+margin: 15px 0;
+padding: 10px;
+border-top: 2px dashed #000000;
+border-bottom: 2px dashed #000000;
+}
+
+button
+{background-color: #3D3D3D;
+color: white;
+border: none;
+border-radius: 5px;
+padding: 12px 25px;
+margin-top: 10px;
+cursor: pointer;
+}
+
+.N-Disponible
+{background-color: #3C3C3C;
+color: white;
+border: none;
+border-radius: 5px;
+padding: 12px 25px;
+margin-top: 10px;
+cursor: default;
+
+}
+
+button:hover
+{background-color: #C46DD2;
+}
+
+.N-Disponible:hover
+{background-color: #3C3C3C;
+}
+
+.carrito {
+position: fixed;
+right: 20px;
+bottom: 20px;
+background-color: #3D3D3D;
+color: white;
+padding: 15px 20px;
+border: 3px solid white;
+border-radius: 50px;
+font-weight: bold;
+box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+cursor: pointer;
+}
+.carrito:hover{
+    background-color: #C46DD2;
+}
+.music{
+position: fixed;
+left: 20px;
+bottom: 10px;
+color: white;
+font-weight: bold;
+cursor: pointer;
+}
+
+footer {
+margin-top: 10px;
+padding: 10px;
+background-image: linear-gradient(180deg, #222, #000000);
+color: white;
+text-align: center;
+border-top: 3px solid white;
+}
