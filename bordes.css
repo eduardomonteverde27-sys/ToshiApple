@@ -17,7 +17,7 @@ body{
     background-image:url("imagenes/es.gif"),
     linear-gradient(180deg, #000000, #C892D3);
     
-    background-size:  45%,cover;
+    background-size:  50%,cover;
     background-position: center;
     background-blend-mode: overlay,normal;
 
@@ -229,4 +229,346 @@ background-image: linear-gradient(180deg, #222, #000000);
 color: white;
 text-align: center;
 border-top: 3px solid white;
+}
+/**Telefono**/
+/* Evitar desbordamientos */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Imágenes adaptables */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Videos de YouTube */
+.ejemplo {
+    width: 100%;
+    max-width: 530px;
+}
+
+.ejemplo iframe {
+    width: 100% !important;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    display: block;
+    border: 0;
+}
+
+/* Biografía */
+.biografia {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.biografia img {
+    max-width: 100%;
+    height: auto;
+}
+
+.biografia h3 {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+/* Menú */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.menu a {
+    white-space: normal;
+}
+
+/* =================================
+   TELÉFONOS Y PANTALLAS PEQUEÑAS
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    /* Encabezado */
+    .encabezado table {
+        width: 100%;
+    }
+
+    .encabezado th {
+        padding: 5px;
+    }
+
+    .logo {
+        width: 75px;
+        height: auto;
+    }
+
+    .encabezado h1 {
+        font-size: 25px;
+    }
+
+    .encabezado p {
+        font-size: 13px;
+    }
+
+    /* Menú */
+    .menu {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .menu a {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    /* Títulos */
+    .titulo-productos {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    /* Biografía */
+    .biografia {
+        flex-direction: column;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .biografia img {
+        max-width: 180px;
+    }
+
+    .biografia h3 {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    /* Catálogo de productos */
+    .productos {
+        width: 100%;
+        padding: 10px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Ejemplos */
+    .ejemplos {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 10px;
+    }
+
+    .ejemplo {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Carrito */
+    .carrito-panel {
+        width: 100%;
+        max-width: 100%;
+        right: 0;
+        left: 0;
+    }
+
+    .carrito-cuerpo {
+        overflow-x: auto;
+    }
+
+    .carrito-tabla {
+        min-width: 450px;
+    }
+
+    .carrito-cliente input {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Música */
+    .music audio {
+        max-width: 100%;
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 15px;
+    }
+
+    .CEO {
+        max-width: 120px;
+    }
+}
+
+/* Teléfonos muy pequeños */
+@media screen and (max-width: 400px) {
+
+    .productos {
+        grid-template-columns: 1fr;
+    }
+
+    .encabezado h1 {
+        font-size: 21px;
+    }
+
+    .menu a {
+        font-size: 12px;
+        padding: 6px;
+    }
+}
+
+
+
+@media screen and (max-width: 600px) {
+
+    /* Reproductor */
+    .music {
+        position: fixed;
+        left: 8px;
+        bottom: 10px;
+
+        width: calc(100vw - 145px);
+        max-width: 230px;
+
+        margin: 0;
+        padding: 0;
+
+        z-index: 900;
+    }
+
+    .music audio {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: 40px;
+    }
+
+    /* Botón carrito */
+    .carrito {
+        position: fixed;
+        right: 8px;
+        bottom: 10px;
+        z-index: 1000;
+    }
+}
+/**Imagenes Telefono**/
+@media screen and (max-width: 500px) {
+
+    /* Imágenes de productos */
+    .producto img {
+        width: 100%;
+        height: 150px;
+        object-fit: contain;
+    }
+
+    /* Imagen de biografía */
+    .biografia img {
+        width: 200px;
+        max-width: 90%;
+        height: auto;
+        flex-shrink: 0;
+    }
+
+    /* Logo */
+    .logo {
+        width: 90px;
+        max-width: none;
+    }
+
+    /* Imagen del footer */
+    .CEO {
+        width: 100px;
+        max-width: none;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    .encabezado {
+        background-size: 300px auto, cover;
+        background-position: center, center;
+        background-repeat: no-repeat, no-repeat;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .productos {
+        width: 100%;
+        padding: 10px;
+        gap: 12px;
+        justify-content: center;
+    }
+
+    .producto {
+        width: calc(50% - 6px);
+        min-width: 0;
+        margin: 0;
+        padding: 10px;
+        top: 0;
+    }
+
+    .producto h3 {
+        font-size: 15px;
+        overflow-wrap: break-word;
+    }
+
+    .producto p {
+        font-size: 13px;
+    }
+
+    .precio {
+        font-size: 18px;
+        padding: 7px;
+    }
+}
+
+/* Teléfonos muy pequeños */
+@media screen and (max-width: 360px) {
+
+    .producto {
+        width: 100%;
+    }
+}
+
+/* Corregir posición de las etiquetas de oferta */
+
+.producto {
+    position: relative;
+    overflow: visible;
+}
+
+.oferta,
+.F-oferta {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 10;
+}
+
+/* Evitar que las imágenes tapen las ofertas */
+.producto img {
+    position: relative;
+    z-index: 1;
 }

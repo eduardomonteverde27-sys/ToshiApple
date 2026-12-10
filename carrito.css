@@ -277,3 +277,118 @@
         display: none;
     }
 }
+/**Telefono**/
+
+
+/* =================================
+   RESPONSIVE DEL CARRITO
+================================= */
+
+.carrito {
+    z-index: 1000;
+}
+
+.carrito-contador {
+    position: absolute;
+}
+
+.carrito-panel {
+    box-sizing: border-box;
+}
+
+.carrito-cuerpo {
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: auto;
+}
+
+.carrito-tabla {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Teléfonos */
+@media screen and (max-width: 600px) {
+
+    .carrito {
+        right: 8px;
+        bottom: 10px;
+        padding: 10px 13px;
+        font-size: 13px;
+    }
+
+    .carrito-panel {
+        position: fixed;
+        top: 10px;
+        right: 10px;
+        bottom: 10px;
+        left: 10px;
+
+        width: auto;
+        max-width: none;
+        height: auto;
+        max-height: none;
+
+        border-radius: 12px;
+        overflow: hidden;
+        z-index: 2000;
+    }
+
+    .carrito-cabecera {
+        flex-shrink: 0;
+        padding: 12px;
+    }
+
+    .carrito-cuerpo {
+        flex: 1;
+        min-height: 0;
+        padding: 10px;
+        overflow-y: auto;
+        overflow-x: auto;
+    }
+
+    .carrito-tabla {
+        min-width: 450px;
+    }
+
+    .carrito-cliente {
+        width: 100%;
+    }
+
+    .carrito-cliente input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .carrito-comprar {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    /* Factura */
+    .factura-fondo {
+        padding: 8px;
+    }
+
+    .factura {
+        width: 100%;
+        max-width: 100%;
+        max-height: 90dvh;
+        padding: 12px;
+        overflow-y: auto;
+    }
+
+    .factura table {
+        font-size: 12px;
+    }
+
+    .factura th,
+    .factura td {
+        padding: 5px;
+    }
+
+    .factura-botones {
+        flex-wrap: wrap;
+    }
+}
+
